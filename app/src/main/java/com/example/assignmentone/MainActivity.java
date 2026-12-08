@@ -39,7 +39,8 @@ public class MainActivity extends AppCompatActivity {
      *
      * @param buttonId id of the ImageButton in activity_main.xml
      * @param index    position of this topic in the arrays
-     */
+    /** Opens the detail screen for the given topic index. */
+
     private void bindButton(int buttonId, final int index) {
         ImageButton button = findViewById(buttonId);
 
