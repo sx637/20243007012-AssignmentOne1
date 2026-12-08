@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- All text sizes and paddings used by the layouts live here, so the layouts
+     themselves do not contain hard-coded sizes. -->
+<resources>
+    <dimen name="banner_title_text_size">40sp</dimen>
+    <dimen name="button_label_text_size">18sp</dimen>
+    <dimen name="detail_header_text_size">28sp</dimen>
+    <dimen name="detail_title_text_size">20sp</dimen>
+    <dimen name="detail_body_text_size">14sp</dimen>
+    <dimen name="spacing_medium">12dp</dimen>
+    <dimen name="spacing_large">16dp</dimen>
+    <dimen name="icon_padding">16dp</dimen>
+</resources>
