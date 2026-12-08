@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-    Part B: main screen layout (portrait).
-    Everything is sized with layout_weight so the screen scales to any device.
-    The only fixed text size is the 40sp banner title, as required by the spec.
+    Part B + C: main screen layout (portrait).
+    Everything is sized with layout_weight so the layout stays responsive.
+    Button backgrounds come from the btn_selector drawable (green / light green).
 -->
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:id="@+id/main"
@@ -40,6 +40,7 @@
         android:layout_width="match_parent"
         android:layout_height="0dp"
         android:layout_weight="1"
+        android:background="@color/green"
         android:orientation="vertical">
 
         <!-- Row 1 -->
@@ -61,7 +62,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="0dp"
                     android:layout_weight="1"
-                    android:background="@android:color/transparent"
+                    android:background="@drawable/btn_selector"
                     android:contentDescription="@string/facilities"
                     android:padding="@dimen/icon_padding"
                     android:scaleType="fitCenter"
@@ -72,7 +73,7 @@
                     android:layout_height="wrap_content"
                     android:gravity="center"
                     android:text="@string/facilities"
-                    android:textColor="@color/black"
+                    android:textColor="@color/white"
                     android:textSize="@dimen/button_label_text_size" />
             </LinearLayout>
 
@@ -88,7 +89,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="0dp"
                     android:layout_weight="1"
-                    android:background="@android:color/transparent"
+                    android:background="@drawable/btn_selector"
                     android:contentDescription="@string/events"
                     android:padding="@dimen/icon_padding"
                     android:scaleType="fitCenter"
@@ -99,7 +100,7 @@
                     android:layout_height="wrap_content"
                     android:gravity="center"
                     android:text="@string/events"
-                    android:textColor="@color/black"
+                    android:textColor="@color/white"
                     android:textSize="@dimen/button_label_text_size" />
             </LinearLayout>
         </LinearLayout>
@@ -123,7 +124,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="0dp"
                     android:layout_weight="1"
-                    android:background="@android:color/transparent"
+                    android:background="@drawable/btn_selector"
                     android:contentDescription="@string/clubs"
                     android:padding="@dimen/icon_padding"
                     android:scaleType="fitCenter"
@@ -134,7 +135,7 @@
                     android:layout_height="wrap_content"
                     android:gravity="center"
                     android:text="@string/clubs"
-                    android:textColor="@color/black"
+                    android:textColor="@color/white"
                     android:textSize="@dimen/button_label_text_size" />
             </LinearLayout>
 
@@ -150,7 +151,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="0dp"
                     android:layout_weight="1"
-                    android:background="@android:color/transparent"
+                    android:background="@drawable/btn_selector"
                     android:contentDescription="@string/support"
                     android:padding="@dimen/icon_padding"
                     android:scaleType="fitCenter"
@@ -161,7 +162,7 @@
                     android:layout_height="wrap_content"
                     android:gravity="center"
                     android:text="@string/support"
-                    android:textColor="@color/black"
+                    android:textColor="@color/white"
                     android:textSize="@dimen/button_label_text_size" />
             </LinearLayout>
         </LinearLayout>
